@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jacob | Cybersecurity</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="scroll-progress" id="scrollProgress"></div>
+<!-- NIERS ACCESS GATE -->
+
+<div class="access-gate" id="accessGate">
+
+    <div class="access-box">
+
+        <div class="access-top">
+            <span>NIERS://ACCESS_GATE</span>
+            <span>AUTH.01</span>
+        </div>
+
+        <div class="access-symbol">
+            <span>◇</span>
+        </div>
+
+        <p class="access-label">IDENTIFICATION REQUIRED</p>
+
+        <h2>Identify User</h2>
+
+        <p class="access-description">
+            Enter a callsign to initialize a NIERS session.
+        </p>
+
+        <div class="access-input-row">
+            <span>&gt;</span>
+
+            <input
+                type="text"
+                id="callsignInput"
+                placeholder="CALLSIGN"
+                maxlength="16"
+                autocomplete="off"
+            >
+        </div>
+
+        <button id="accessButton">
+            INITIALIZE
+        </button>
+
+        <p class="access-message" id="accessMessage">
+            AWAITING USER INPUT_
+        </p>
+
+    </div>
+
+</div>
+    <nav>
+<div class="logo">
+    <svg class="logo-symbol" viewBox="0 0 48 48" aria-hidden="true">
+
+        <!-- Crescent moon -->
+        <path
+            d="M29 5
+               C18 7, 11 15, 11 24
+               C11 34, 19 42, 29 43
+               C22 38, 19 31, 19 24
+               C19 16, 22 10, 29 5Z"
+        />
+
+        <!-- Four-point star -->
+        <path
+            class="logo-star"
+            d="M31 17
+               L33 22
+               L38 24
+               L33 26
+               L31 31
+               L29 26
+               L24 24
+               L29 22
+               Z"
+        />
+
+    </svg>
+
+    <span>NIERS</span>
+</div>
+       <div class="nav-links">
+    <a href="#about"><span>01</span> ABOUT</a>
+    <a href="#projects"><span>02</span> PROJECTS</a>
+    <a href="#lab"><span>03</span> TERMINAL</a>
+    <a href="#contact"><span>04</span> CONTACT</a>
+</div>
+<div class="nav-session" id="navSession">
+    <span id="navUser">USER://UNKNOWN</span>
+    <span id="navIdentity">NR-0000 // LVL.00</span>
+</div>
+    </nav>
+
+    <main>
+
+        <section class="hero">
+<div class="hero-system-line">
+    <span>NIERS://USER_INTERFACE</span>
+    <span>SYS.01</span>
+</div>
+            <p class="eyebrow">CYBERSECURITY • NMSU</p>
+
+            <p class="intro">
+                Cybersecurity student building skills in Python,
+                Linux, networking, and information security.
+            </p>
+            <div class="boot-info">
+    <span>NIERS_OS</span>
+    <span>BUILD 0.1</span>
+    <span>SECURE_INTERFACE</span>
+</div>
+           <div class="status-panel">
+
+    <div class="status-header">
+        SYSTEM STATUS
+        <span>● ONLINE</span>
+    </div>
+
+    <div class="status-line">
+        <span>&gt; STUDENT</span>
+        <strong>NMSU</strong>
+    </div>
+
+    <div class="status-line">
+        <span>&gt; FOCUS</span>
+        <strong>CYBERSECURITY</strong>
+    </div>
+
+    <div class="status-line">
+        <span>&gt; CURRENT</span>
+        <strong>BUILDING</strong>
+    </div>
+
+    <div class="status-line">
+        <span>&gt; STATUS</span>
+        <strong>ONLINE</strong>
+    </div>
+
+</div> 
+<div class="status-line">
+    <span>&gt; LOCAL TIME</span>
+    <strong id="systemClock">--:--:--</strong>
+</div>
+
+        </section>
+
+
+       <section id="about">
+
+    <div class="section-header">
+        <span>SYS://PROFILE</span>
+        <span id="profileUserID">USER_ID: UNKNOWN</span>
+    </div>
+
+    <h2>About</h2>
+
+    <div class="profile-panel">
+
+        <div class="profile-row">
+            <span>IDENTITY</span>
+            <strong>Jacob Lerma</strong>
+        </div>
+
+        <div class="profile-row">
+            <span>ROLE</span>
+            <strong>Cybersecurity Student</strong>
+        </div>
+
+        <div class="profile-row">
+            <span>INSTITUTION</span>
+            <strong>New Mexico State University</strong>
+        </div>
+
+        <div class="profile-row">
+            <span>FOCUS</span>
+            <strong>Cybersecurity / Linux / Python</strong>
+        </div>
+
+        <div class="profile-row">
+            <span>STATUS</span>
+            <strong>BUILDING...</strong>
+        </div>
+
+    </div>
+
+    <p class="about-text">
+        I'm currently studying cybersecurity at New Mexico State University.
+        I'm building my foundation through programming, Linux, networking,
+        and hands-on security projects.
+    </p>
+
+</section>
+
+
+<section id="projects">
+
+
+      <section id="projects">
+
+    <div class="section-header">
+        <span>SYS://PROJECTS</span>
+        <span>ACCESS_LEVEL: PUBLIC</span>
+    </div>
+
+    <h2>Projects</h2>
+
+    <div class="project-grid">
+
+        <div class="project">
+            <p class="project-number">01</p>
+
+            <h3>Python Spending Tracker</h3>
+
+            <p>
+                A Python application built as part of my computer science coursework.
+                Tracks spending and organizes financial data.
+            </p>
+
+            <div class="project-tags">
+                <span>PYTHON</span>
+                <span>CS1</span>
+            </div>
+        </div>
+
+
+        <div class="project">
+            <p class="project-number">02</p>
+
+            <h3>Linux Home Lab</h3>
+
+            <p>
+                A personal Linux environment for learning system administration,
+                networking, and cybersecurity fundamentals.
+            </p>
+
+            <div class="project-tags">
+                <span>LINUX</span>
+                <span>NETWORKING</span>
+            </div>
+        </div>
+
+
+        <div class="project">
+            <p class="project-number">03</p>
+
+            <h3>Future Security Project</h3>
+
+            <p>
+                A future cybersecurity project documenting hands-on security
+                experiments and techniques.
+            </p>
+
+            <div class="project-tags">
+                <span>SECURITY</span>
+                <span>LAB</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+      <section id="lab">
+
+    <div class="section-header">
+        <span>SYS://TERMINAL</span>
+        <span>ACCESS_LEVEL: PUBLIC</span>
+    </div>
+
+    <h2>NIERS Terminal</h2>
+
+    <div class="terminal">
+
+        <div class="terminal-header">
+            <span>NIERS://SYSTEM</span>
+            <span>ONLINE</span>
+        </div>
+
+        <div class="terminal-output">
+            <p>NIERS TERMINAL v1.0</p>
+            <p>Connection established.</p>
+            <p>Type <span class="terminal-command">help</span> for available commands.</p>
+        </div>
+
+        <div class="terminal-input">
+            <span>&gt;</span>
+            <input type="text" id="terminalInput" autocomplete="off">
+        </div>
+
+    </div>
+
+</section>
+
+
+       <section id="contact">
+
+    <div class="section-header">
+        <span>SYS://CONTACT</span>
+        <span>CHANNEL: OPEN</span>
+    </div>
+
+    <h2>Contact</h2>
+
+    <div class="contact-panel">
+
+        <div class="contact-row">
+            <span>CHANNEL</span>
+            <strong>EMAIL</strong>
+        </div>
+
+        <div class="contact-row">
+            <span>ADDRESS</span>
+            <a href="mailto:jacob@niers.us">jacob@niers.us</a>
+        </div>
+
+        <div class="contact-row">
+            <span>STATUS</span>
+            <strong>AVAILABLE</strong>
+        </div>
+
+    </div>
+
+    <a class="contact-button" href="mailto:jacob@niers.us">
+        &gt; INITIATE CONTACT
+    </a>
+
+</section>
+
+    </main>
+
+</body>
+<script src="script.js"></script>
+</html>
